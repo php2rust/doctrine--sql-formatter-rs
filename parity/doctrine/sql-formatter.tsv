@@ -1,15 +1,15 @@
 # doctrine/sql-formatter at 9563949f5cd3bd12a17d12fb980528bc141c5806: upstream test	method	status	rust test
-tests/SqlFormatterTest.php	SqlFormatterTest::testCliHighlight	pending	
-tests/SqlFormatterTest.php	SqlFormatterTest::testCompress	pending	
-tests/SqlFormatterTest.php	SqlFormatterTest::testFormat	pending	
-tests/SqlFormatterTest.php	SqlFormatterTest::testFormatHighlight	pending	
-tests/SqlFormatterTest.php	SqlFormatterTest::testFormatLongConcat	pending	
-tests/SqlFormatterTest.php	SqlFormatterTest::testHighlight	pending	
-tests/SqlFormatterTest.php	SqlFormatterTest::testHighlightBinary	pending	
-tests/SqlFormatterTest.php	SqlFormatterTest::testUsePre	pending	
-tests/TokenizerTest.php	TokenizerTest::testInternalKeywordListsAreSortedForEasierMaintenance	pending	
-tests/TokenizerTest.php	TokenizerTest::testKeywordsAreDisjunctive	pending	
-tests/TokenizerTest.php	TokenizerTest::testKeywordsAreSingleUpperWord	pending	
-tests/TokenizerTest.php	TokenizerTest::testKeywordsReservedContainAllIntersectedReservedKeywords	pending	
-tests/TokenizerTest.php	TokenizerTest::testTokenize	pending	
-tests/TokenizerTest.php	TokenizerTest::testTokenizeLongConcat	pending	
+tests/SqlFormatterTest.php	SqlFormatterTest::testCliHighlight	ported	tests/sql_formatter_test.rs::testCliHighlight
+tests/SqlFormatterTest.php	SqlFormatterTest::testCompress	ported	tests/sql_formatter_test.rs::testCompress
+tests/SqlFormatterTest.php	SqlFormatterTest::testFormat	ported	tests/sql_formatter_test.rs::testFormat
+tests/SqlFormatterTest.php	SqlFormatterTest::testFormatHighlight	ported	tests/sql_formatter_test.rs::testFormatHighlight
+tests/SqlFormatterTest.php	SqlFormatterTest::testFormatLongConcat	ported	tests/sql_formatter_test.rs::testFormatLongConcat
+tests/SqlFormatterTest.php	SqlFormatterTest::testHighlight	ported	tests/sql_formatter_test.rs::testHighlight
+tests/SqlFormatterTest.php	SqlFormatterTest::testHighlightBinary	ported	tests/sql_formatter_test.rs::testHighlightBinary
+tests/SqlFormatterTest.php	SqlFormatterTest::testUsePre	ported	tests/sql_formatter_test.rs::testUsePre
+tests/TokenizerTest.php	TokenizerTest::testInternalKeywordListsAreSortedForEasierMaintenance	ported	tests/tokenizer_test.rs::testInternalKeywordListsAreSortedForEasierMaintenance
+tests/TokenizerTest.php	TokenizerTest::testKeywordsAreDisjunctive	ported	tests/tokenizer_test.rs::testKeywordsAreDisjunctive
+tests/TokenizerTest.php	TokenizerTest::testKeywordsAreSingleUpperWord	ported	tests/tokenizer_test.rs::testKeywordsAreSingleUpperWord
+tests/TokenizerTest.php	TokenizerTest::testKeywordsReservedContainAllIntersectedReservedKeywords	ported	tests/tokenizer_test.rs::testKeywordsReservedContainAllIntersectedReservedKeywords
+tests/TokenizerTest.php	TokenizerTest::testTokenize	ported	tests/tokenizer_test.rs::testTokenize
+tests/TokenizerTest.php	TokenizerTest::testTokenizeLongConcat	ported	tests/tokenizer_test.rs::testTokenizeLongConcat

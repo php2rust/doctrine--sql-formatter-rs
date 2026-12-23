@@ -1,9 +1,9 @@
 # doctrine/sql-formatter at 9563949f5cd3bd12a17d12fb980528bc141c5806: upstream file	classes	code lines	status	rust files
-src/CliHighlighter.php	CliHighlighter	59	pending	
-src/Cursor.php	Cursor	36	pending	
-src/Highlighter.php	Highlighter	31	pending	
-src/HtmlHighlighter.php	HtmlHighlighter	69	pending	
-src/NullHighlighter.php	NullHighlighter	21	pending	
-src/SqlFormatter.php	SqlFormatter	332	pending	
-src/Token.php	Token	48	pending	
-src/Tokenizer.php	Tokenizer	838	pending	
+src/CliHighlighter.php	CliHighlighter	59	ported	src/cli_highlighter.rs
+src/Cursor.php	Cursor	36	ported	src/cursor.rs
+src/Highlighter.php	Highlighter	31	ported	src/highlighter.rs
+src/HtmlHighlighter.php	HtmlHighlighter	69	ported	src/html_highlighter.rs
+src/NullHighlighter.php	NullHighlighter	21	ported	src/null_highlighter.rs
+src/SqlFormatter.php	SqlFormatter	332	ported	src/sql_formatter.rs
+src/Token.php	Token	48	ported	src/token.rs
+src/Tokenizer.php	Tokenizer	838	ported	src/tokenizer.rs
