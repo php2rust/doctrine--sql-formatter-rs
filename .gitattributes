@@ -1,0 +1,3 @@
+# The upstream test data and the recordings are compared byte for byte
+tests/fixtures/** -text
+tests/data/** -text

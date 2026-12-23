@@ -1,1 +1,11 @@
 # rust file	package	upstream path	reference
+src/cli_highlighter.rs	doctrine/sql-formatter	src/CliHighlighter.php	9563949f5cd3bd12a17d12fb980528bc141c5806
+src/cursor.rs	doctrine/sql-formatter	src/Cursor.php	9563949f5cd3bd12a17d12fb980528bc141c5806
+src/highlighter.rs	doctrine/sql-formatter	src/Highlighter.php	9563949f5cd3bd12a17d12fb980528bc141c5806
+src/html_highlighter.rs	doctrine/sql-formatter	src/HtmlHighlighter.php	9563949f5cd3bd12a17d12fb980528bc141c5806
+src/null_highlighter.rs	doctrine/sql-formatter	src/NullHighlighter.php	9563949f5cd3bd12a17d12fb980528bc141c5806
+src/sql_formatter.rs	doctrine/sql-formatter	src/SqlFormatter.php	9563949f5cd3bd12a17d12fb980528bc141c5806
+src/token.rs	doctrine/sql-formatter	src/Token.php	9563949f5cd3bd12a17d12fb980528bc141c5806
+src/tokenizer.rs	doctrine/sql-formatter	src/Tokenizer.php	9563949f5cd3bd12a17d12fb980528bc141c5806
+tests/sql_formatter_test.rs	doctrine/sql-formatter	tests/SqlFormatterTest.php	9563949f5cd3bd12a17d12fb980528bc141c5806
+tests/tokenizer_test.rs	doctrine/sql-formatter	tests/TokenizerTest.php	9563949f5cd3bd12a17d12fb980528bc141c5806

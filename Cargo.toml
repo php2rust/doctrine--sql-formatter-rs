@@ -13,6 +13,11 @@ autotests = false
 name = "integration"
 path = "tests/main.rs"
 
+# Upstream's bin/sql-formatter.
+[[bin]]
+name = "sql-formatter"
+test = false
+
 [dependencies]
 php-value = { workspace = true }
 
