@@ -1,0 +1,15 @@
+# doctrine/sql-formatter at 9563949f5cd3bd12a17d12fb980528bc141c5806: upstream test	method	status	rust test
+tests/SqlFormatterTest.php	SqlFormatterTest::testCliHighlight	pending	
+tests/SqlFormatterTest.php	SqlFormatterTest::testCompress	pending	
+tests/SqlFormatterTest.php	SqlFormatterTest::testFormat	pending	
+tests/SqlFormatterTest.php	SqlFormatterTest::testFormatHighlight	pending	
+tests/SqlFormatterTest.php	SqlFormatterTest::testFormatLongConcat	pending	
+tests/SqlFormatterTest.php	SqlFormatterTest::testHighlight	pending	
+tests/SqlFormatterTest.php	SqlFormatterTest::testHighlightBinary	pending	
+tests/SqlFormatterTest.php	SqlFormatterTest::testUsePre	pending	
+tests/TokenizerTest.php	TokenizerTest::testInternalKeywordListsAreSortedForEasierMaintenance	pending	
+tests/TokenizerTest.php	TokenizerTest::testKeywordsAreDisjunctive	pending	
+tests/TokenizerTest.php	TokenizerTest::testKeywordsAreSingleUpperWord	pending	
+tests/TokenizerTest.php	TokenizerTest::testKeywordsReservedContainAllIntersectedReservedKeywords	pending	
+tests/TokenizerTest.php	TokenizerTest::testTokenize	pending	
+tests/TokenizerTest.php	TokenizerTest::testTokenizeLongConcat	pending	
