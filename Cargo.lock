@@ -74,19 +74,26 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
-name = "php2rust-doctrine-sql-formatter"
+name = "php2rs-compatibility-tools"
 version = "0.1.0"
-dependencies = [
- "php2rust-value",
-]
-
-[[package]]
-name = "php2rust-value"
-version = "0.1.0"
-source = "git+https://github.com/php2rust/compatibility-tools?branch=main#b56c0644848c9854c04d5e368a50a6bd38d996cb"
+source = "git+https://github.com/php2rust/compatibility-tools?branch=main#835c496a48499ba805418c70cd3abb87efa3dda7"
 dependencies = [
  "getrandom",
  "jiff",
+]
+
+[[package]]
+name = "php2rs-doctrine-sql-formatter"
+version = "0.1.0+1.5.4"
+dependencies = [
+ "php2rs-compatibility-tools",
+]
+
+[[package]]
+name = "php2rust-doctrine-sql-formatter"
+version = "0.1.0"
+dependencies = [
+ "php2rs-doctrine-sql-formatter",
 ]
 
 [[package]]

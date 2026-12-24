@@ -4,9 +4,9 @@
 //!
 //! Upstream: none
 
-use php_value::json::decode_assoc;
-use php_value::{Key, PhpString, Thrown, Value, ops};
-use php2rust_doctrine_sql_formatter::{
+use php2rs_compatibility_tools::value::json::decode_assoc;
+use php2rs_compatibility_tools::value::{Key, PhpString, Thrown, Value, ops};
+use php2rs_doctrine_sql_formatter::{
     CliHighlighter, HtmlHighlighter, NullHighlighter, SqlFormatter, Tokenizer,
 };
 

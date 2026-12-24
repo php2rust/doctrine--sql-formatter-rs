@@ -7,7 +7,7 @@
 
 use std::collections::BTreeMap;
 
-use php_value::string::trim;
+use php2rs_compatibility_tools::value::string::trim;
 
 use crate::bytes::htmlentities;
 use crate::highlighter::{Highlight, Highlighter};

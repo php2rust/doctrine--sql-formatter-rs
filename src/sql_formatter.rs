@@ -8,8 +8,8 @@
 
 use std::fmt;
 
-use php_value::string::trim;
-use php_value::{PhpString, Thrown};
+use php2rs_compatibility_tools::value::string::trim;
+use php2rs_compatibility_tools::value::{PhpString, Thrown};
 
 use crate::bytes::{collapse_whitespace, replace, rtrim, str_repeat, substr_from_end};
 use crate::cli_highlighter::CliHighlighter;

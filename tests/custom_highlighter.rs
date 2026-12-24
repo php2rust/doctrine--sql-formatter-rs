@@ -2,7 +2,7 @@
 //!
 //! Upstream: none
 
-use php2rust_doctrine_sql_formatter::{Highlighter, SqlFormatter, TokenType};
+use php2rs_doctrine_sql_formatter::{Highlighter, SqlFormatter, TokenType};
 
 /// Hides everything.
 struct Nothing;

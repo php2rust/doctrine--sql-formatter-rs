@@ -4,10 +4,10 @@
 
 use std::collections::BTreeSet;
 
-use php2rust_doctrine_sql_formatter::tokenizer::keywords::{
+use php2rs_doctrine_sql_formatter::tokenizer::keywords::{
     FUNCTIONS, RESERVED, RESERVED_NEWLINE, RESERVED_TOPLEVEL,
 };
-use php2rust_doctrine_sql_formatter::{Token, TokenType, Tokenizer};
+use php2rs_doctrine_sql_formatter::{Token, TokenType, Tokenizer};
 
 use crate::reserved_keywords::{
     KEYWORDS_RESERVED_MARIADB, KEYWORDS_RESERVED_MSSQL, KEYWORDS_RESERVED_MYSQL,
