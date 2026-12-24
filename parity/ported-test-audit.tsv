@@ -1,0 +1,15 @@
+upstream file	upstream test	rust test	audit status	notes
+tests/SqlFormatterTest.php	SqlFormatterTest::testCliHighlight	tests/sql_formatter_test.rs::testCliHighlight	reviewed	
+tests/SqlFormatterTest.php	SqlFormatterTest::testCompress	tests/sql_formatter_test.rs::testCompress	reviewed	
+tests/SqlFormatterTest.php	SqlFormatterTest::testFormat	tests/sql_formatter_test.rs::testFormat	reviewed	
+tests/SqlFormatterTest.php	SqlFormatterTest::testFormatHighlight	tests/sql_formatter_test.rs::testFormatHighlight	reviewed	
+tests/SqlFormatterTest.php	SqlFormatterTest::testFormatLongConcat	tests/sql_formatter_test.rs::testFormatLongConcat	reviewed	20,000 parts, as upstream
+tests/SqlFormatterTest.php	SqlFormatterTest::testHighlight	tests/sql_formatter_test.rs::testHighlight	reviewed	
+tests/SqlFormatterTest.php	SqlFormatterTest::testHighlightBinary	tests/sql_formatter_test.rs::testHighlightBinary	reviewed	the branch for a PHP without ENT_IGNORE (before 5.4) is left out
+tests/SqlFormatterTest.php	SqlFormatterTest::testUsePre	tests/sql_formatter_test.rs::testUsePre	reviewed	
+tests/TokenizerTest.php	TokenizerTest::testInternalKeywordListsAreSortedForEasierMaintenance	tests/tokenizer_test.rs::testInternalKeywordListsAreSortedForEasierMaintenance	reviewed	
+tests/TokenizerTest.php	TokenizerTest::testKeywordsAreDisjunctive	tests/tokenizer_test.rs::testKeywordsAreDisjunctive	reviewed	
+tests/TokenizerTest.php	TokenizerTest::testKeywordsAreSingleUpperWord	tests/tokenizer_test.rs::testKeywordsAreSingleUpperWord	reviewed	
+tests/TokenizerTest.php	TokenizerTest::testKeywordsReservedContainAllIntersectedReservedKeywords	tests/tokenizer_test.rs::testKeywordsReservedContainAllIntersectedReservedKeywords	reviewed	
+tests/TokenizerTest.php	TokenizerTest::testTokenize	tests/tokenizer_test.rs::testTokenize	reviewed	
+tests/TokenizerTest.php	TokenizerTest::testTokenizeLongConcat	tests/tokenizer_test.rs::testTokenizeLongConcat	reviewed	20,000 parts, as upstream
