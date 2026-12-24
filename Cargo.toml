@@ -30,12 +30,11 @@ workspace = true
 resolver = "3"
 
 # PHP behaviour crates from php2rust/compatibility-tools. The php2rust
-# repositories are named by branch main, and Cargo.lock records the
-# commits. The alias keeps `php_value::` in code. To work on both
-# repositories, override the git source with a local path in an
-# uncommitted .cargo/config.toml (see README.md).
-# The other ports name the same branch, so a build that uses them together
-# has one php2rust-value and php_value types match.
+# repositories name each other by `branch = "main"`, so a build has one copy
+# of each crate; Cargo.lock records the commits. The alias keeps
+# `php_value::` in code. To work on both repositories, override the git
+# source with a local path in an uncommitted .cargo/config.toml (see
+# README.md).
 [workspace.dependencies]
 php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
 # Lints for every member (`[lints] workspace = true`), the same rule set as
