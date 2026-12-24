@@ -1,11 +1,11 @@
 # Doctrine SqlFormatter
 
-Private workspace crate: a port of `doctrine/sql-formatter` 1.5.4
+A port of `doctrine/sql-formatter` 1.5.4
 (`9563949f`). MIT; source and tests copyright Jeremy Dorn and the Doctrine
 Project. Unofficial, not affiliated with or endorsed by Doctrine.
 
 ```rust
-use php2rust_doctrine_sql_formatter::{HtmlHighlighter, NullHighlighter, SqlFormatter};
+use php2rs_doctrine_sql_formatter::{HtmlHighlighter, NullHighlighter, SqlFormatter};
 
 let text = SqlFormatter::new(NullHighlighter).format("SELECT * FROM users")?;
 let html = SqlFormatter::new(HtmlHighlighter::default()).highlight("SELECT 1");

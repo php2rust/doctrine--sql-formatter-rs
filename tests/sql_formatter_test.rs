@@ -2,7 +2,7 @@
 //!
 //! Upstream: doctrine/sql-formatter tests/SqlFormatterTest.php
 
-use php2rust_doctrine_sql_formatter::{
+use php2rs_doctrine_sql_formatter::{
     CliHighlighter, HtmlHighlighter, NullHighlighter, SqlFormatter,
 };
 

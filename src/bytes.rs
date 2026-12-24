@@ -6,7 +6,7 @@
 use std::collections::HashMap;
 use std::sync::OnceLock;
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 /// PCRE's `\s` without `/u`.
 pub const fn is_space(byte: u8) -> bool {

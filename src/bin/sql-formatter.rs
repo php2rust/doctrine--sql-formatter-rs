@@ -7,7 +7,7 @@ use std::error::Error;
 use std::io::{self, Read as _, Write as _};
 use std::{env, process};
 
-use php2rust_doctrine_sql_formatter::SqlFormatter;
+use php2rs_doctrine_sql_formatter::SqlFormatter;
 
 fn run() -> Result<(), Box<dyn Error>> {
     let sql = if let Some(sql) = env::args_os().nth(1) {

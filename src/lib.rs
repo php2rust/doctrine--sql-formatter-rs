@@ -2,7 +2,7 @@
 //! SQL queries for people to read.
 //!
 //! ```
-//! use php2rust_doctrine_sql_formatter::{NullHighlighter, SqlFormatter};
+//! use php2rs_doctrine_sql_formatter::{NullHighlighter, SqlFormatter};
 //!
 //! let formatter = SqlFormatter::new(NullHighlighter);
 //! let sql = formatter.format("SELECT id FROM users WHERE id=1").unwrap();
